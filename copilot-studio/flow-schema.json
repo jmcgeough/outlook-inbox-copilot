@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "project": { "type": "string" },
+    "stage": { "type": "string" },
+    "urgency": { "type": "string", "enum": ["High", "Medium", "Low"] },
+    "next_action": { "type": "string" },
+    "reasons": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["project", "stage", "urgency", "next_action"]
+}

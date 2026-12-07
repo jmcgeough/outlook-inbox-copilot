@@ -1,0 +1,55 @@
+# Inbox Copilot taxonomy
+# Edit this file to fit your team. No code changes needed.
+# Every email gets exactly one Project, one Stage and one Urgency level.
+
+projects:
+  Cedar Bluff Cabernet:
+    keywords: [cedar bluff, cbc, cabernet]
+  Laguna Rose:
+    keywords: [laguna, rose, rosé]
+  Harvest Moon Sparkling:
+    keywords: [harvest moon, sparkling, hms]
+  Holiday Gift Packs:
+    keywords: [gift pack, holiday, vap, value added pack]
+  General / Admin:
+    keywords: []          # fallback when nothing else matches
+
+stages:
+  # Listed in lifecycle order. Highest keyword score wins; ties go to the later stage.
+  Concept & Brief:
+    keywords: [brief, concept, consumer insight, positioning, innovation]
+  Packaging & Label:
+    keywords: [label, artwork, proof, dieline, capsule, carton, packaging, printer]
+  Compliance (TTB/COLA):
+    keywords: [cola, ttb, compliance, formula approval, label approval, rejected, correction]
+  Pricing & Programming:
+    keywords: [pricing, price, depletion allowance, programming, promo, discount, fob, frontline]
+  Production & Bottling:
+    keywords: [bottling, bottle, production, glass, cork, supply, inventory, out of stock, backorder]
+  Launch & Distribution:
+    keywords: [distributor, launch, sell sheet, sell-in, chain, retailer, placement, ship date, allocation]
+  Reporting & Insights:
+    keywords: [depletion report, nielsen, iri, circana, sales report, recap, dashboard, scorecard]
+  Admin / Other:
+    keywords: []          # fallback when no stage keywords match
+
+urgency:
+  high_keywords: [urgent, asap, today, eod, end of day, rejected, out of stock, deadline, past due, escalat]
+  low_keywords: [newsletter, fyi, unsubscribe, webinar, no action needed, for your records]
+  # Senders whose mail is always at least Medium
+  vip_domains: [southernglazers.com, rndc-usa.com, ttb.gov]
+  vip_senders: [vp.marketing@ridgelinewine.example]
+  # A deadline within this many days of the received date makes the email High
+  deadline_window_days: 2
+
+# What the agent does in Outlook for each result
+actions:
+  category_prefixes:
+    project: "Proj: "
+    stage: "Stage: "
+  urgency_categories:
+    High: "Urgent"
+    Medium: "Follow Up"
+    Low: "FYI"
+  flag_high_urgency: true
+  move_low_to_folder: "Reference"

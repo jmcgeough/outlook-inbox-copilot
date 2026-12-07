@@ -1,0 +1,7 @@
+pyyaml>=6.0
+requests>=2.31
+msal>=1.28
+# Optional: only needed when INBOX_COPILOT_ENGINE=llm
+openai>=1.40
+# Dev
+pytest>=8.0

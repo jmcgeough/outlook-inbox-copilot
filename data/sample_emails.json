@@ -1,0 +1,89 @@
+[
+  {
+    "id": "m01",
+    "sender": "compliance@ridgelinewine.example",
+    "subject": "COLA rejected: Laguna Rose 2025 back label",
+    "body": "TTB rejected the Laguna rose COLA. They need a correction to the alcohol statement on the back label. Please send revised artwork by Tuesday so we can resubmit.",
+    "received": "2026-12-07T08:12:00"
+  },
+  {
+    "id": "m02",
+    "sender": "j.alvarez@southernglazers.com",
+    "subject": "Cedar Bluff Cab out of stock in NorCal",
+    "body": "Our NorCal warehouse is out of stock on Cedar Bluff Cabernet 750ml. Two chain accounts are asking when we can ship. Can you confirm inventory and the next allocation ASAP?",
+    "received": "2026-12-07T08:40:00"
+  },
+  {
+    "id": "m03",
+    "sender": "studio@brightlabelprinting.example",
+    "subject": "Proof v3 attached: Harvest Moon Sparkling front label",
+    "body": "Attached is proof v3 of the Harvest Moon front label with the foil changes. Let us know if you approve or have markups. Our press slot is next week.",
+    "received": "2026-12-07T09:05:00",
+    "has_attachments": true
+  },
+  {
+    "id": "m04",
+    "sender": "vp.marketing@ridgelinewine.example",
+    "subject": "Holiday gift pack recap for exec meeting",
+    "body": "Can you pull together a recap of holiday gift pack depletions vs plan for Thursday's exec meeting? Circana and distributor depletion report numbers are fine.",
+    "received": "2026-12-07T09:30:00"
+  },
+  {
+    "id": "m05",
+    "sender": "newsletter@winebusiness.example",
+    "subject": "This week in wine: DTC shipping trends",
+    "body": "Your weekly newsletter. Read about DTC shipping trends and upcoming webinars. Unsubscribe at any time.",
+    "received": "2026-12-07T06:00:00"
+  },
+  {
+    "id": "m06",
+    "sender": "finance@ridgelinewine.example",
+    "subject": "Q1 pricing: Laguna Rose frontline and depletion allowance",
+    "body": "Attaching the draft Q1 frontline pricing and depletion allowance for Laguna rose. Please review the promo calendar and send comments when you can.",
+    "received": "2026-12-07T10:15:00",
+    "has_attachments": true
+  },
+  {
+    "id": "m07",
+    "sender": "ops@ridgelinewine.example",
+    "subject": "Bottling schedule moved: Harvest Moon",
+    "body": "Glass supply is delayed so the Harvest Moon sparkling bottling run moved one week. Production will confirm the new date Friday.",
+    "received": "2026-12-07T11:02:00"
+  },
+  {
+    "id": "m08",
+    "sender": "insights@ridgelinewine.example",
+    "subject": "Weekly Nielsen scorecard",
+    "body": "FYI the weekly Nielsen scorecard and dashboard are posted. No action needed.",
+    "received": "2026-12-07T07:45:00"
+  },
+  {
+    "id": "m09",
+    "sender": "k.chen@ridgelinewine.example",
+    "subject": "Sell sheet for Cedar Bluff distributor launch",
+    "body": "Sales needs the Cedar Bluff sell sheet for the distributor launch meeting. Deadline: 12/9. Can you send the latest version?",
+    "received": "2026-12-07T12:20:00"
+  },
+  {
+    "id": "m10",
+    "sender": "innovation@ridgelinewine.example",
+    "subject": "New concept brief: low-alcohol sparkling",
+    "body": "Sharing an early concept brief for a low-alcohol sparkling extension. Consumer insight deck attached. Thoughts welcome over the next couple of weeks.",
+    "received": "2026-12-07T13:10:00",
+    "has_attachments": true
+  },
+  {
+    "id": "m11",
+    "sender": "hr@ridgelinewine.example",
+    "subject": "Benefits open enrollment reminder",
+    "body": "Reminder that open enrollment closes Friday. For your records.",
+    "received": "2026-12-07T14:00:00"
+  },
+  {
+    "id": "m12",
+    "sender": "buyer@coastalmarkets.example",
+    "subject": "Holiday VAP placement at Coastal Markets",
+    "body": "We can give the holiday value added pack an endcap placement if the gift packs ship by 12/15. Please confirm the ship date.",
+    "received": "2026-12-07T15:30:00"
+  }
+]
