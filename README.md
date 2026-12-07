@@ -114,8 +114,10 @@ pytest
 
 At Unum I built a Microsoft Copilot agent for Broker of Record changes: drop in the broker email and attachments, and it fills the home office template and points out missing information. It cut processing time per request from about 25 minutes to 10. Inbox Copilot applies the same idea one step earlier, to the inbox itself, so the right emails reach the right workflow first.
 
-Built by **Jake McGeough** · [LinkedIn](https://www.linkedin.com/in/jacob-mcgeough)
+## About the author
 
-## License
+**Jake McGeough** builds sales and revenue operations systems: CRM rollouts, reporting and dashboards, and AI agents that take manual work off sales and account teams.
 
-MIT
+[LinkedIn](https://www.linkedin.com/in/jacob-mcgeough) · [More projects](https://github.com/jmcgeough)
+
+© 2026 Jacob McGeough. All rights reserved.
